@@ -19,7 +19,7 @@ if ($_SERVER['REQUEST_METHOD'] === "POST") {
     } else {
         echo "Nom manquant ou trop long";
     }
-    if (!empty($prenom_post) && strlen($prenom_post) <= 50) {
+    if (!empty($prenom_post)) {
         $prenom = $prenom_post;
     } else {
         echo "Prénom manquant ou trop long";
