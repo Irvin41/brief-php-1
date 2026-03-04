@@ -22,4 +22,5 @@ $fichier = 'messages.txt';
 <a href="brief1.php">Retour au formulaire</a>
 
 </body>
+
 </html>

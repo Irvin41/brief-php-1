@@ -25,10 +25,10 @@ if ($_SERVER['REQUEST_METHOD'] === "POST") {
         echo "Prénom manquant ou trop long";
     }
 
-    if (!empty($email_post) && filter_var($email_post, FILTER_VALIDATE_EMAIL)) {
+    if (!empty($email_post)) {
         $email = $email_post;
     } else {
-        echo "Email manquant ou invalide";
+        echo "Email manquant";
     }
 
     if (!empty($message_post)) {
