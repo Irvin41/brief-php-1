@@ -14,15 +14,15 @@ if ($_SERVER['REQUEST_METHOD'] === "POST") {
     $email_post   = trim($_POST["email"]);
     $message_post = trim($_POST["message"]);
 
-    if (!empty($nom_post) && strlen($nom_post) <= 50) {
+    if (!empty($nom_post)) {
         $nom = $nom_post;
     } else {
-        echo "Nom manquant ou trop long";
+        echo "Nom manquant";
     }
     if (!empty($prenom_post)) {
         $prenom = $prenom_post;
     } else {
-        echo "Prénom manquant ou trop long";
+        echo "Prénom manquant";
     }
 
     if (!empty($email_post)) {

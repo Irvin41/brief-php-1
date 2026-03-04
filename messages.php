@@ -18,9 +18,7 @@ $fichier = 'messages.txt';
 <h1>Messages enregistrés</h1>
 
 <pre><?php echo file_get_contents($fichier); ?></pre>
-
 <a href="brief1.php">Retour au formulaire</a>
 
 </body>
-
 </html>
